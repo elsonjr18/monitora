@@ -1,0 +1,8 @@
+{
+  "name": "Monitoramento Caranguejo Noronha",
+  "description": "Aplicativo para registro de caranguejos amarelos em Fernando de Noronha com foto e geolocalização.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
